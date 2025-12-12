@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Oxanium', cursive;
+}
+
+body {
+  text-align: center;
+  background: linear-gradient(to bottom, #6ab7f5, #fff);
+  min-height: 100vh;
+}
+
+main {
+  display: inline-block;
+  margin-top: 20px;
+  position: relative;
+}
+
+
+.pokedex {
+  width: 750px;      
+  height: auto;
+  z-index: 1;
+}
+
+
+.pokemon__data {
+  position: absolute;
+  top: 190px;
+  left: 190px;
+  transform: translateX(-50%);
+  font-weight: 700;
+  font-size: 32px;
+  color: white;
+  text-shadow: 2px 2px 4px #000;
+  z-index: 3;
+}
+
+
+
+.pokemon__image {
+  position: absolute;
+  top: 320px;
+  left: 190px;    
+  width: 240px;
+  height: auto;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+}
+
+
+
+/*  INFORMAÇÕES  */
+.pokemon__info {
+  position: absolute;
+  top: 200px;
+  left: 460px;
+  width: 250px;
+
+  background: rgba(0, 0, 0, 0.2);
+  padding: 15px 20px;
+  border-radius: 10px;
+
+  color: black;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+  z-index: 4;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pokemon__info span {
+  color: #004400; 
+}
+
+
+
+/* CAMPO DE PESQUISA  */
+.form {
+  position: absolute;
+  top: 500px; 
+  left: 25%;
+  transform: translateX(-50%);
+  width: 350px;
+  z-index: 10;
+}
+
+.input__search {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #333;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #3a444d;
+  box-shadow: -3px 4px 0 #888, -5px 7px 0 #333;
+}
+
+/* BOTÕES   */
+.buttons {
+  position: absolute;
+  top: 500px;
+  left: 78%;
+  transform: translateX(-50%);
+  display: flex;
+  width: 300px;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.button {
+  width: 47%;
+  padding: 12px;
+  background: #444;
+  border: 2px solid #000;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  box-shadow: -2px 3px 0 #222, -4px 6px 0 #000;
+}
+
+.button:active {
+  box-shadow: inset -4px 4px 0 #222;
+  transform: scale(0.95);
+}
